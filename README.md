@@ -1,3 +1,8 @@
+# AREDN Tools
+Tools to monitor my AREDN node.
+
+1) aredn_node: Check the AREDN map and report a node's status. Furthermore has an option to check to see if it is up and send email if not.
+
 # AREDN Node Status
 
 Run in the project's Conda environment:
